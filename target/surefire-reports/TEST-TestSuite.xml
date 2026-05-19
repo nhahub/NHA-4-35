@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="63.032" tests="21" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="115.985" tests="21" errors="0" skipped="0" failures="0">
   <properties>
-    <property name="java.specification.version" value="25"/>
+    <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
     <property name="java.class.path" value="C:\Users\M.HEPTON\Desktop\DEPI_Graduation_Project\Sauce_Demo\SauceDemo\SauceDemo\target\test-classes;C:\Users\M.HEPTON\Desktop\DEPI_Graduation_Project\Sauce_Demo\SauceDemo\SauceDemo\target\classes;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-java\4.39.0\selenium-java-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-api\4.39.0\selenium-api-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.39.0\selenium-chrome-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.39.0\selenium-chromium-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-json\4.39.0\selenium-json-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.39.0\selenium-manager-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v141\4.39.0\selenium-devtools-v141-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.39.0\selenium-devtools-v142-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.39.0\selenium-devtools-v143-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.39.0\selenium-edge-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.39.0\selenium-firefox-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-http\4.39.0\selenium-http-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.39.0\selenium-ie-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.39.0\selenium-remote-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\M.HEPTON\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\M.HEPTON\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\M.HEPTON\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-api\1.56.0\opentelemetry-api-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-context\1.56.0\opentelemetry-context-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-common\1.56.0\opentelemetry-common-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.56.0\opentelemetry-exporter-logging-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.56.0\opentelemetry-sdk-common-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.56.0\opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.56.0\opentelemetry-sdk-extension-autoconfigure-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.56.0\opentelemetry-sdk-trace-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.56.0\opentelemetry-sdk-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.56.0\opentelemetry-sdk-metrics-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.56.0\opentelemetry-sdk-logs-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\net\bytebuddy\byte-buddy\1.18.2\byte-buddy-1.18.2.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-os\4.39.0\selenium-os-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\commons\commons-exec\1.6.0\commons-exec-1.6.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.39.0\selenium-safari-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-support\4.39.0\selenium-support-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\M.HEPTON\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\M.HEPTON\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\M.HEPTON\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\M.HEPTON\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\M.HEPTON\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\M.HEPTON\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\M.HEPTON\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\M.HEPTON\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\M.HEPTON\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\M.HEPTON\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\M.HEPTON\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\M.HEPTON\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\M.HEPTON\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\M.HEPTON\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\M.HEPTON\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\M.HEPTON\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\M.HEPTON\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\M.HEPTON\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\M.HEPTON\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\M.HEPTON\.m2\repository\io\rest-assured\rest-assured\6.0.0\rest-assured-6.0.0.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\groovy\groovy\5.0.3\groovy-5.0.3.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\groovy\groovy-xml\5.0.3\groovy-xml-5.0.3.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\M.HEPTON\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\M.HEPTON\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\M.HEPTON\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\M.HEPTON\.m2\repository\io\rest-assured\json-path\6.0.0\json-path-6.0.0.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\groovy\groovy-json\5.0.3\groovy-json-5.0.3.jar;C:\Users\M.HEPTON\.m2\repository\io\rest-assured\rest-assured-common\6.0.0\rest-assured-common-6.0.0.jar;C:\Users\M.HEPTON\.m2\repository\io\rest-assured\xml-path\6.0.0\xml-path-6.0.0.jar;C:\Users\M.HEPTON\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\M.HEPTON\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\M.HEPTON\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\M.HEPTON\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;C:\Users\M.HEPTON\.m2\repository\io\qameta\allure\allure-testng\2.32.0\allure-testng-2.32.0.jar;C:\Users\M.HEPTON\.m2\repository\io\qameta\allure\allure-java-commons\2.32.0\allure-java-commons-2.32.0.jar;C:\Users\M.HEPTON\.m2\repository\io\qameta\allure\allure-model\2.32.0\allure-model-2.32.0.jar;C:\Users\M.HEPTON\.m2\repository\io\qameta\allure\allure-test-filter\2.32.0\allure-test-filter-2.32.0.jar;"/>
@@ -11,29 +11,29 @@
     <property name="java.vendor.url" value="https://java.oracle.com/"/>
     <property name="user.timezone" value="Africa/Cairo"/>
     <property name="os.name" value="Windows 10"/>
-    <property name="java.vm.specification.version" value="25"/>
+    <property name="java.vm.specification.version" value="21"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
-    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25\bin"/>
-    <property name="sun.java.command" value="C:\Users\M.HEPTON\AppData\Local\Temp\surefire7632724220497434006\surefirebooter-20260519013852120_3.jar C:\Users\M.HEPTON\AppData\Local\Temp\surefire7632724220497434006 2026-05-19T01-38-51_931-jvmRun1 surefire-20260519013852120_1tmp surefire_0-20260519013852120_2tmp"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin"/>
+    <property name="sun.java.command" value="C:\Users\M.HEPTON\AppData\Local\Temp\surefire12047660998478168309\surefirebooter-20260519185129320_3.jar C:\Users\M.HEPTON\AppData\Local\Temp\surefire12047660998478168309 2026-05-19T18-51-29_149-jvmRun1 surefire-20260519185129320_1tmp surefire_0-20260519185129320_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\M.HEPTON\Desktop\DEPI_Graduation_Project\Sauce_Demo\SauceDemo\SauceDemo\target\test-classes;C:\Users\M.HEPTON\Desktop\DEPI_Graduation_Project\Sauce_Demo\SauceDemo\SauceDemo\target\classes;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-java\4.39.0\selenium-java-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-api\4.39.0\selenium-api-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.39.0\selenium-chrome-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.39.0\selenium-chromium-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-json\4.39.0\selenium-json-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.39.0\selenium-manager-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v141\4.39.0\selenium-devtools-v141-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.39.0\selenium-devtools-v142-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.39.0\selenium-devtools-v143-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.39.0\selenium-edge-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.39.0\selenium-firefox-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-http\4.39.0\selenium-http-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.39.0\selenium-ie-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.39.0\selenium-remote-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\M.HEPTON\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\M.HEPTON\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\M.HEPTON\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-api\1.56.0\opentelemetry-api-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-context\1.56.0\opentelemetry-context-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-common\1.56.0\opentelemetry-common-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.56.0\opentelemetry-exporter-logging-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.56.0\opentelemetry-sdk-common-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.56.0\opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.56.0\opentelemetry-sdk-extension-autoconfigure-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.56.0\opentelemetry-sdk-trace-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.56.0\opentelemetry-sdk-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.56.0\opentelemetry-sdk-metrics-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.56.0\opentelemetry-sdk-logs-1.56.0.jar;C:\Users\M.HEPTON\.m2\repository\net\bytebuddy\byte-buddy\1.18.2\byte-buddy-1.18.2.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-os\4.39.0\selenium-os-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\commons\commons-exec\1.6.0\commons-exec-1.6.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.39.0\selenium-safari-driver-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\org\seleniumhq\selenium\selenium-support\4.39.0\selenium-support-4.39.0.jar;C:\Users\M.HEPTON\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\M.HEPTON\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\M.HEPTON\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\M.HEPTON\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\M.HEPTON\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\M.HEPTON\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\M.HEPTON\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\M.HEPTON\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\M.HEPTON\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\M.HEPTON\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\M.HEPTON\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\M.HEPTON\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\M.HEPTON\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\M.HEPTON\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\M.HEPTON\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\M.HEPTON\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\M.HEPTON\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\M.HEPTON\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\M.HEPTON\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\M.HEPTON\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\M.HEPTON\.m2\repository\io\rest-assured\rest-assured\6.0.0\rest-assured-6.0.0.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\groovy\groovy\5.0.3\groovy-5.0.3.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\groovy\groovy-xml\5.0.3\groovy-xml-5.0.3.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\M.HEPTON\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\M.HEPTON\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\M.HEPTON\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\M.HEPTON\.m2\repository\io\rest-assured\json-path\6.0.0\json-path-6.0.0.jar;C:\Users\M.HEPTON\.m2\repository\org\apache\groovy\groovy-json\5.0.3\groovy-json-5.0.3.jar;C:\Users\M.HEPTON\.m2\repository\io\rest-assured\rest-assured-common\6.0.0\rest-assured-common-6.0.0.jar;C:\Users\M.HEPTON\.m2\repository\io\rest-assured\xml-path\6.0.0\xml-path-6.0.0.jar;C:\Users\M.HEPTON\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\M.HEPTON\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\M.HEPTON\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\M.HEPTON\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;C:\Users\M.HEPTON\.m2\repository\io\qameta\allure\allure-testng\2.32.0\allure-testng-2.32.0.jar;C:\Users\M.HEPTON\.m2\repository\io\qameta\allure\allure-java-commons\2.32.0\allure-java-commons-2.32.0.jar;C:\Users\M.HEPTON\.m2\repository\io\qameta\allure\allure-model\2.32.0\allure-model-2.32.0.jar;C:\Users\M.HEPTON\.m2\repository\io\qameta\allure\allure-test-filter\2.32.0\allure-test-filter-2.32.0.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\M.HEPTON"/>
     <property name="user.language" value="en"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
-    <property name="java.version.date" value="2025-10-21"/>
-    <property name="java.home" value="C:\Program Files\Java\jdk-25"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.10"/>
     <property name="file.separator" value="\"/>
     <property name="basedir" value="C:\Users\M.HEPTON\Desktop\DEPI_Graduation_Project\Sauce_Demo\SauceDemo\SauceDemo"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\M.HEPTON\AppData\Local\Temp\surefire7632724220497434006\surefirebooter-20260519013852120_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\M.HEPTON\AppData\Local\Temp\surefire12047660998478168309\surefirebooter-20260519185129320_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="java.runtime.version" value="25.0.1+8-LTS-27"/>
+    <property name="java.runtime.version" value="21.0.10+8-LTS-217"/>
     <property name="webdriver.edge.driver" value="C:\Users\M.HEPTON\.cache\selenium\msedgedriver\win64\148.0.3967.70\msedgedriver.exe"/>
     <property name="user.name" value="M.HEPTON"/>
     <property name="stdout.encoding" value="Cp1252"/>
@@ -41,185 +41,162 @@
     <property name="os.version" value="10.0"/>
     <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
     <property name="file.encoding" value="UTF-8"/>
+    <property name="browser" value="edge"/>
     <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
     <property name="localRepository" value="C:\Users\M.HEPTON\.m2\repository"/>
     <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
     <property name="java.io.tmpdir" value="C:\Users\M504A~1.HEP\AppData\Local\Temp\"/>
-    <property name="java.version" value="25.0.1"/>
+    <property name="java.version" value="21.0.10"/>
     <property name="user.dir" value="C:\Users\M.HEPTON\Desktop\DEPI_Graduation_Project\Sauce_Demo\SauceDemo\SauceDemo"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Java\jdk-25\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\Program Files\Microsoft\jdk-17.0.14.7-hotspot\bin;C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Users\M.HEPTON\.jdks\openjdk-22.0.2\bin;c:\Users\M.HEPTON\AppData\Local\Programs\cursor\resources\app\bin;c:\Users\M.HEPTON\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\nodejs\;C:\Program Files\Maven\apache-maven-3.9.12\bin;C:\Program Files\Java\jdk-25\bin;C:\Users\M.HEPTON\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\dotnet\;C:\Users\M.HEPTON\scoop\shims;C:\Users\M.HEPTON\AppData\Local\Microsoft\WindowsApps;C:\Users\M.HEPTON\AppData\Local\Programs\Microsoft VS Code\bin;C:\src\flutter\bin;E:\dart-sdk\bin;C:\Program Files\Git\bin\git;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.1.4\bin;C:\Program Files\JetBrains\PyCharm Community Edition 2024.1.4\bin;C:\Users\M.HEPTON\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\M.HEPTON\AppData\Roaming\npm;C:\Users\M.HEPTON\AppData\Local\JetBrains\Toolbox\scripts;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.6.1\bin;C:\Program Files (x86)\BrowserStackLocal\;C:\Program Files\JetBrains\PyCharm Community Edition 2024.1.4\bin;;."/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\Program Files\Microsoft\jdk-17.0.14.7-hotspot\bin;C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Users\M.HEPTON\.jdks\openjdk-22.0.2\bin;c:\Users\M.HEPTON\AppData\Local\Programs\cursor\resources\app\bin;c:\Users\M.HEPTON\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\nodejs\;C:\Program Files\Maven\apache-maven-3.9.12\bin;C:\Program Files\Java\jdk-21.0.10\bin;C:\Users\M.HEPTON\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\dotnet\;C:\Program Files\GitHub CLI\;C:\Users\M.HEPTON\scoop\shims;C:\Users\M.HEPTON\AppData\Local\Microsoft\WindowsApps;C:\Users\M.HEPTON\AppData\Local\Programs\Microsoft VS Code\bin;C:\src\flutter\bin;E:\dart-sdk\bin;C:\Program Files\Git\bin\git;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.1.4\bin;C:\Program Files\JetBrains\PyCharm Community Edition 2024.1.4\bin;C:\Users\M.HEPTON\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\M.HEPTON\AppData\Roaming\npm;C:\Users\M.HEPTON\AppData\Local\JetBrains\Toolbox\scripts;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.6.1\bin;C:\Program Files (x86)\BrowserStackLocal\;C:\Program Files\JetBrains\PyCharm Community Edition 2024.1.4\bin;;C:\Program Files\Java\jdk-21.0.10\bin;;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="stderr.encoding" value="Cp1252"/>
     <property name="java.vendor" value="Oracle Corporation"/>
-    <property name="java.vm.version" value="25.0.1+8-LTS-27"/>
-    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="java.vm.version" value="21.0.10+8-LTS-217"/>
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
-    <property name="java.class.version" value="69.0"/>
+    <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="continueShoppingNavigationTest" classname="com.SauceDemo.Swanglabs.TestCase.CartTest" time="7.794">
+  <testcase name="continueShoppingNavigationTest" classname="com.SauceDemo.Swanglabs.TestCase.CartTest" time="20.47">
     <system-out><![CDATA[No alert present to accept.
-No alert present to accept.
-No alert present to accept.
 ]]></system-out>
     <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
-May 19, 2026 1:39:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+May 19, 2026 6:51:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+May 19, 2026 6:51:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:00 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+May 19, 2026 6:51:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-May 19, 2026 1:39:00 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+May 19, 2026 6:51:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:51:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-May 19, 2026 1:39:00 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+May 19, 2026 6:51:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="navigateToCheckoutTest" classname="com.SauceDemo.Swanglabs.TestCase.CartTest" time="7.93"/>
-  <testcase name="removeProductFromCartTestAndVerifyCartIsEmpty" classname="com.SauceDemo.Swanglabs.TestCase.CartTest" time="8.085"/>
-  <testcase name="verifyMultipleProductsAddedToCartByNames" classname="com.SauceDemo.Swanglabs.TestCase.CartTest" time="2.427">
+  <testcase name="verifyMultipleProductsAddedToCartAsNumbers" classname="com.SauceDemo.Swanglabs.TestCase.CartTest" time="5.556">
+    <system-out><![CDATA[No alert present to accept.
+]]></system-out>
+    <system-err><![CDATA[May 19, 2026 6:51:58 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:51:58 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="navigateToCheckoutTest" classname="com.SauceDemo.Swanglabs.TestCase.CartTest" time="7.779">
     <system-out><![CDATA[No alert present to accept.
 No alert present to accept.
 ]]></system-out>
-    <system-err><![CDATA[May 19, 2026 1:39:11 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+  </testcase>
+  <testcase name="removeProductFromCartTestAndVerifyCartIsEmpty" classname="com.SauceDemo.Swanglabs.TestCase.CartTest" time="8.11">
+    <system-err><![CDATA[May 19, 2026 6:52:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:11 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-May 19, 2026 1:39:11 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:11 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-May 19, 2026 1:39:12 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:12 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+May 19, 2026 6:52:06 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="verifyMultipleProductsAddedToCartAsNumbers" classname="com.SauceDemo.Swanglabs.TestCase.CartTest" time="3.107">
-    <system-out><![CDATA[No alert present to accept.
-]]></system-out>
-  </testcase>
-  <testcase name="checkoutMandatoryFieldsTest" classname="com.SauceDemo.Swanglabs.TestCase.CheckoutTest" time="3.132"/>
-  <testcase name="successfulCheckoutFlow" classname="com.SauceDemo.Swanglabs.TestCase.CheckoutTest" time="2.928"/>
-  <testcase name="AddSpecificItemsToCart" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="0.011">
-    <system-err><![CDATA[May 19, 2026 1:39:16 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:16 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-May 19, 2026 1:39:17 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:17 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-May 19, 2026 1:39:18 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:18 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-]]></system-err>
-  </testcase>
-  <testcase name="AddToCartSuccessfully" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="2.431">
+  <testcase name="verifyMultipleProductsAddedToCartByNames" classname="com.SauceDemo.Swanglabs.TestCase.CartTest" time="6.869">
     <system-out><![CDATA[No alert present to accept.
 No alert present to accept.
+]]></system-out>
+    <system-err><![CDATA[May 19, 2026 6:52:10 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:52:10 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+May 19, 2026 6:52:14 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:52:14 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="checkoutMandatoryFieldsTest" classname="com.SauceDemo.Swanglabs.TestCase.CheckoutTest" time="0.394">
+    <system-err><![CDATA[May 19, 2026 6:52:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:52:23 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="successfulCheckoutFlow" classname="com.SauceDemo.Swanglabs.TestCase.CheckoutTest" time="1.286">
+    <system-out><![CDATA[No alert present to accept.
 No alert present to accept.
 ]]></system-out>
-    <system-err><![CDATA[May 19, 2026 1:39:21 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[May 19, 2026 6:52:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:21 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+May 19, 2026 6:52:26 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="verifyBackFromDetailReturnsToInventory" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="0.179">
-    <system-out><![CDATA[No alert present to accept.
-]]></system-out>
-    <system-err><![CDATA[May 19, 2026 1:39:27 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:27 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-May 19, 2026 1:39:28 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:28 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-]]></system-err>
-  </testcase>
-  <testcase name="verifyCartIconNavigatesToCartPage" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="0.822">
+  <testcase name="AddToCartSuccessfully" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="2.426">
     <system-out><![CDATA[No alert present to accept.
 ]]></system-out>
   </testcase>
-  <testcase name="verifyClickProductImageNavigatesToDetailPage" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="1.445">
+  <testcase name="testSortProductsByPriceLowToHigh" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="7.053">
     <system-out><![CDATA[No alert present to accept.
 ]]></system-out>
-    <system-err><![CDATA[May 19, 2026 1:39:30 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[May 19, 2026 6:52:37 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:30 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-May 19, 2026 1:39:32 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:32 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+May 19, 2026 6:52:37 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="verifyClickProductNameNavigatesToDetailPage" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="4.708">
+  <testcase name="verifyBackFromDetailReturnsToInventory" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="8.525">
     <system-out><![CDATA[No alert present to accept.
 ]]></system-out>
-    <system-err><![CDATA[May 19, 2026 1:39:34 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+  </testcase>
+  <testcase name="verifyCartIconNavigatesToCartPage" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="2.97">
+    <system-out><![CDATA[No alert present to accept.
+]]></system-out>
+    <system-err><![CDATA[May 19, 2026 6:52:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:34 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+May 19, 2026 6:52:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+May 19, 2026 6:52:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:52:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="endToEthPurchaseTest" classname="com.SauceDemo.Swanglabs.TestCase.EndToEndTest" time="3.816">
-    <system-err><![CDATA[May 19, 2026 1:39:25 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+  <testcase name="verifyClickProductImageNavigatesToDetailPage" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="3.946">
+    <system-out><![CDATA[No alert present to accept.
+No alert present to accept.
+]]></system-out>
+  </testcase>
+  <testcase name="verifyClickProductNameNavigatesToDetailPage" classname="com.SauceDemo.Swanglabs.TestCase.inventoryTest" time="4.297"/>
+  <testcase name="successfulCheckoutFlow" classname="com.SauceDemo.Swanglabs.TestCase.EndToEndTest" time="0.545">
+    <system-err><![CDATA[May 19, 2026 6:52:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:25 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+May 19, 2026 6:52:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+May 19, 2026 6:52:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:52:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="ClickOnProductAndVerifyIfItTheSameProduct" classname="com.SauceDemo.Swanglabs.TestCase.ProductTest" time="6.238">
+  <testcase name="loginTest[standard_user, secret_sauce, success](1)" classname="com.SauceDemo.Swanglabs.TestCase.LoginTest" time="1.26">
     <system-out><![CDATA[No alert present to accept.
 ]]></system-out>
-  </testcase>
-  <testcase name="loginTest[standard_user, secret_sauce, success](1)" classname="com.SauceDemo.Swanglabs.TestCase.LoginTest" time="6.987">
-    <system-out><![CDATA[No alert present to accept.
-]]></system-out>
-  </testcase>
-  <testcase name="loginTest[locked_out_user, secret_sauce, error](2)" classname="com.SauceDemo.Swanglabs.TestCase.LoginTest" time="4.494">
-    <system-out><![CDATA[No alert present to accept.
-]]></system-out>
-  </testcase>
-  <testcase name="loginTest[invalid_user, secret_sauce, error](3)" classname="com.SauceDemo.Swanglabs.TestCase.LoginTest" time="1.47">
-    <system-out><![CDATA[No alert present to accept.
-]]></system-out>
-    <system-err><![CDATA[May 19, 2026 1:39:50 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[May 19, 2026 6:52:53 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:50 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+May 19, 2026 6:52:53 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+May 19, 2026 6:52:54 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:52:54 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+May 19, 2026 6:52:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:52:55 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="loginTest[, , error](4)" classname="com.SauceDemo.Swanglabs.TestCase.LoginTest" time="1.486">
-    <system-out><![CDATA[No alert present to accept.
-]]></system-out>
-    <system-err><![CDATA[May 19, 2026 1:39:53 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:53 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-]]></system-err>
-  </testcase>
-  <testcase name="loginTest[standard_user, wrong_pass, error](5)" classname="com.SauceDemo.Swanglabs.TestCase.LoginTest" time="1.411">
-    <system-out><![CDATA[No alert present to accept.
-]]></system-out>
-    <system-err><![CDATA[May 19, 2026 1:39:55 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:55 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-]]></system-err>
-  </testcase>
-  <testcase name="shouldLoginUsingCookies" classname="com.SauceDemo.Swanglabs.TestCase.RestAssuredTest" time="3.926">
+  <testcase name="loginTest[locked_out_user, secret_sauce, error](2)" classname="com.SauceDemo.Swanglabs.TestCase.LoginTest" time="4.994">
     <system-out><![CDATA[Request method:	POST
 Request URI:	https://qacart-todo.herokuapp.com/api/v1/users/register
 Proxy:			<none>
@@ -233,41 +210,70 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "tuan.baumbach@hotmail.com",
-    "password": "ok53hx71k3sy",
-    "firstName": "Margarito",
-    "lastName": "Leffler"
+    "email": "carson.stanton@hotmail.com",
+    "password": "9awfglz8bmt",
+    "firstName": "Latarsha",
+    "lastName": "Champlin"
 }
 HTTP/1.1 201 Created
 Access-Control-Allow-Origin: *
-Content-Length: 287
+Content-Length: 286
 Content-Type: application/json; charset=utf-8
-Date: Mon, 18 May 2026 22:39:45 GMT
-Etag: W/"11f-7ptY+IuAFsh5z2w+fANa6Q1i08s"
+Date: Tue, 19 May 2026 15:53:01 GMT
+Etag: W/"11e-+edx2x8OS9xc1TVYy5Wktc7eTSg"
 Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
-Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=7GOooOAr0MmBBiklbOe%2F6wwa6SlCqRSLwd4YVT3D5z4%3D\u0026sid=812dcc77-0bd0-43b1-a5f1-b25750382959\u0026ts=1779143985"}],"max_age":3600}
-Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=7GOooOAr0MmBBiklbOe%2F6wwa6SlCqRSLwd4YVT3D5z4%3D&sid=812dcc77-0bd0-43b1-a5f1-b25750382959&ts=1779143985"
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=d7r7Yvzku4g2GgABNabiawXnpfHlZQB9KQYXGHQzObI%3D\u0026sid=812dcc77-0bd0-43b1-a5f1-b25750382959\u0026ts=1779205981"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=d7r7Yvzku4g2GgABNabiawXnpfHlZQB9KQYXGHQzObI%3D&sid=812dcc77-0bd0-43b1-a5f1-b25750382959&ts=1779205981"
 Server: Heroku
-Set-Cookie: access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMGI5NTMxOWExMzMyMDAxNWZiYjMwZiIsImZpcnN0TmFtZSI6Ik1hcmdhcml0byIsImxhc3ROYW1lIjoiTGVmZmxlciIsImlhdCI6MTc3OTE0Mzk4NX0.FNUoAtA4zDn04uDli6CU-IA19hL49G61vLRNRMtBTXU; Path=/
-Set-Cookie: userID=j%3A%226a0b95319a13320015fbb30f%22; Path=/
-Set-Cookie: firstName=Margarito; Path=/
+Set-Cookie: access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMGM4NzVkZDAxMGM3MDAxNWVlYWVmZiIsImZpcnN0TmFtZSI6IkxhdGFyc2hhIiwibGFzdE5hbWUiOiJDaGFtcGxpbiIsImlhdCI6MTc3OTIwNTk4MX0.e1Oya-wGy5BrCa4arQx1kZnA9-4T8CFsdC-dmDc766g; Path=/
+Set-Cookie: userID=j%3A%226a0c875dd010c70015eeaeff%22; Path=/
+Set-Cookie: firstName=Latarsha; Path=/
 Via: 1.1 heroku-router
 X-Powered-By: Express
 
 {
-    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMGI5NTMxOWExMzMyMDAxNWZiYjMwZiIsImZpcnN0TmFtZSI6Ik1hcmdhcml0byIsImxhc3ROYW1lIjoiTGVmZmxlciIsImlhdCI6MTc3OTE0Mzk4NX0.FNUoAtA4zDn04uDli6CU-IA19hL49G61vLRNRMtBTXU",
-    "userID": "6a0b95319a13320015fbb30f",
-    "firstName": "Margarito"
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMGM4NzVkZDAxMGM3MDAxNWVlYWVmZiIsImZpcnN0TmFtZSI6IkxhdGFyc2hhIiwibGFzdE5hbWUiOiJDaGFtcGxpbiIsImlhdCI6MTc3OTIwNTk4MX0.e1Oya-wGy5BrCa4arQx1kZnA9-4T8CFsdC-dmDc766g",
+    "userID": "6a0c875dd010c70015eeaeff",
+    "firstName": "Latarsha"
 }
+No alert present to accept.
 ]]></system-out>
-    <system-err><![CDATA[May 19, 2026 1:39:41 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[May 19, 2026 6:52:59 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:41 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
-WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-May 19, 2026 1:39:45 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-WARNING: Unable to find CDP implementation matching 148
-May 19, 2026 1:39:45 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+May 19, 2026 6:52:59 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
+  <testcase name="loginTest[invalid_user, secret_sauce, error](3)" classname="com.SauceDemo.Swanglabs.TestCase.LoginTest" time="5.301">
+    <system-out><![CDATA[No alert present to accept.
+]]></system-out>
+    <system-err><![CDATA[May 19, 2026 6:53:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:53:08 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="loginTest[, , error](4)" classname="com.SauceDemo.Swanglabs.TestCase.LoginTest" time="2.526">
+    <system-out><![CDATA[No alert present to accept.
+]]></system-out>
+    <system-err><![CDATA[May 19, 2026 6:53:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:53:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="loginTest[standard_user, wrong_pass, error](5)" classname="com.SauceDemo.Swanglabs.TestCase.LoginTest" time="5.902">
+    <system-out><![CDATA[No alert present to accept.
+]]></system-out>
+    <system-err><![CDATA[May 19, 2026 6:53:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 19, 2026 6:53:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 148.0.3967.70. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="ClickOnProductAndVerifyIfItTheSameProduct" classname="com.SauceDemo.Swanglabs.TestCase.ProductTest" time="1.747">
+    <system-out><![CDATA[No alert present to accept.
+]]></system-out>
+  </testcase>
+  <testcase name="shouldLoginUsingCookies" classname="com.SauceDemo.Swanglabs.TestCase.RestAssuredTest" time="6.017"/>
 </testsuite>

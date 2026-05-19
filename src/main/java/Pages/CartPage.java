@@ -15,7 +15,6 @@ public class CartPage extends BasePage {
 
     private final By continueShoppingButton = By.id("continue-shopping");
     private final By CartItems = By.className("inventory_item_name");
-    private final By CartItemPrices = By.className("inventory_item_price");
     private final By removeBackpackButton = By.id("remove-sauce-labs-backpack");
     private final By removeBikeLightButton = By.id("remove-sauce-labs-bike-light");
     private final By CheckoutButton = By.id("checkout");
@@ -35,7 +34,7 @@ public class CartPage extends BasePage {
     }
 
     @Step
-    public CartPage Load() {
+    public CartPage NavigateToCart() {
         driver.get("https://www.saucedemo.com/cart.html");
         return this;
     }

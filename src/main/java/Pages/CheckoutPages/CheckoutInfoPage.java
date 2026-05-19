@@ -27,11 +27,10 @@ public class CheckoutInfoPage extends BasePage {
 
     public CheckoutInfoPage(WebDriver driver) {
         super(driver);
-
     }
 
     @Step
-    public CheckoutInfoPage Load() {
+    public CheckoutInfoPage NavigateToCheckoutPage() {
         driver.get("https://www.saucedemo.com/checkout-step-one.html");
         return this;
     }
@@ -48,17 +47,21 @@ public class CheckoutInfoPage extends BasePage {
 
     @Step
     public CheckoutInfoPage enterInformation(String fName, String lName, String zip) {
-        Load();
+        NavigateToCheckoutPage();
         SendKeys(firstName, fName);
         SendKeys(lastName, lName);
         SendKeys(ZIPCodeField, zip);
         return this;
     }
+
+
     @Step
     public CheckoutOverviewPage clickContinue() {
         ClickElement(ContinueButton);
         return new CheckoutOverviewPage(driver);
     }
+
+
     @Step
     public CheckoutInfoPage clickContinueBeforeFilledTheFields() {
         ClickElement(ContinueButton);
@@ -72,9 +75,7 @@ public class CheckoutInfoPage extends BasePage {
     }
 
     public String MandatoryFieldsErrorMessage() {
-
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-
         try {
             return wait.until(ExpectedConditions.visibilityOfElementLocated(errorLocator))
                     .getText()
@@ -86,10 +87,10 @@ public class CheckoutInfoPage extends BasePage {
 
     public String getErrorMessageText() {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-
         // Wait for visibility, then grab and return the inner text
         return wait.until(ExpectedConditions.visibilityOfElementLocated(errorLocator)).getText().trim();
     }
+
 
 }
 

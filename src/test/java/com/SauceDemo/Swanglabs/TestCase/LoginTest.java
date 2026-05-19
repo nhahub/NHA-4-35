@@ -3,11 +3,14 @@ package com.SauceDemo.Swanglabs.TestCase;
 import com.SauceDemo.Swanglabs.Bases.BaseTest;
 import Pages.InventoryPage;
 import Pages.LoginPage;
+import io.qameta.allure.*;
 import org.testng.Assert;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
-
+@Epic("Account Authentication")
+@Feature("Login Management Flow")
+@Owner("Amany Abdel Salam")
 public class LoginTest extends BaseTest {
 
     @DataProvider(name = "loginData")
@@ -22,6 +25,8 @@ public class LoginTest extends BaseTest {
     }
 
     @Test(dataProvider = "loginData")
+    @Story("Verify system behavior against various user login scenarios")
+    @Description("This test executes a comprehensive matrix of standard, locked-out, invalid, and empty credentials to ensure correct access token delegation or error message rendering.")
     public void loginTest(String user, String pass, String expectedResult) {
         LoginPage loginPage = new LoginPage(getDriver());
         loginPage
@@ -38,40 +43,6 @@ public class LoginTest extends BaseTest {
         }
     }
 
-
-//     ── Test 2: ConfigUtils-driven
-//    @Test
-//    public void loginTestWithConfig() {
-//
-//        String testUser = System.getProperty("testUser", "standard_user");
-//
-//        getDriver().get(ConfigUtils.getBaseUrl());
-//
-//        LoginPage loginPage = new LoginPage(getDriver());
-//        loginPage.login(ConfigUtils.getUserName(), ConfigUtils.getPassword());
-//
-//        if (testUser.contains("locked")
-//                || testUser.isEmpty()
-//                || testUser.contains("unlisted_user")
-//                || ConfigUtils.getUserName().isEmpty()
-//                || testUser.contains("integer_user")
-//                || testUser.contains("Sql_user")
-//                || testUser.contains("javaScript_user")
-//                || testUser.contains("long_name")
-//                || ConfigUtils.getPassword().isEmpty()) {
-//
-//            Assert.assertTrue(loginPage.isErrorMessageDisplayed(),
-//                    "Expected error message for: " + testUser);
-//            Assert.assertTrue(loginPage.getErrorMessage().contains("sad"),
-//                    "Expected 'sad' in error message for: " + testUser);
-//
-//        } else {
-//
-//            InventoryPage homePage = new InventoryPage(getDriver());
-//            Assert.assertTrue(homePage.isTitleDisplayed(),
-//                    "Expected inventory page for: " + testUser);
-//        }
-//    }
 
 }
 

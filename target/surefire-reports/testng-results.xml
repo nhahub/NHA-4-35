@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="21" passed="21" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-19T01:38:56 EEST" name="Surefire suite" finished-at="2026-05-19T01:39:57 EEST" duration-ms="60929">
+  <suite started-at="2026-05-19T18:51:32 EEST" name="Surefire suite" finished-at="2026-05-19T18:53:26 EEST" duration-ms="113891">
     <groups>
     </groups>
-    <test started-at="2026-05-19T01:38:56 EEST" name="Surefire test" finished-at="2026-05-19T01:39:57 EEST" duration-ms="60929">
+    <test started-at="2026-05-19T18:51:32 EEST" name="Surefire test" finished-at="2026-05-19T18:53:26 EEST" duration-ms="113891">
       <class name="com.SauceDemo.Swanglabs.TestCase.EndToEndTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.EndToEndTest@7f8633ae]" started-at="2026-05-19T01:39:15 EEST" name="setUp" finished-at="2026-05-19T01:39:18 EEST" duration-ms="3054" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.EndToEndTest@39651a82]" started-at="2026-05-19T18:52:22 EEST" name="setUp" finished-at="2026-05-19T18:52:23 EEST" duration-ms="1238" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="endToEthPurchaseTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.EndToEndTest@7f8633ae]" started-at="2026-05-19T01:39:18 EEST" name="endToEthPurchaseTest" finished-at="2026-05-19T01:39:25 EEST" duration-ms="6980" status="PASS">
+        <test-method signature="successfulCheckoutFlow()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.EndToEndTest@39651a82]" started-at="2026-05-19T18:52:24 EEST" name="successfulCheckoutFlow" description="Verify End-to-End Successful Checkout and Order Placement Flow" finished-at="2026-05-19T18:52:31 EEST" duration-ms="7808" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- endToEthPurchaseTest -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.EndToEndTest@7f8633ae]" started-at="2026-05-19T01:39:25 EEST" name="tearDown" finished-at="2026-05-19T01:39:27 EEST" duration-ms="1862" status="PASS">
+        </test-method> <!-- successfulCheckoutFlow -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.EndToEndTest@39651a82]" started-at="2026-05-19T18:52:31 EEST" name="tearDown" finished-at="2026-05-19T18:52:34 EEST" duration-ms="2494" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=endToEthPurchaseTest status=SUCCESS method=EndToEndTest.endToEthPurchaseTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.EndToEndTest@7f8633ae] output={null}]]]>
+                <![CDATA[[TestResult name=successfulCheckoutFlow status=SUCCESS method=EndToEndTest.successfulCheckoutFlow()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.EndToEndTest@39651a82] output={null}]]]>
               </value>
             </param>
           </params>
@@ -28,95 +28,95 @@
         </test-method> <!-- tearDown -->
       </class> <!-- com.SauceDemo.Swanglabs.TestCase.EndToEndTest -->
       <class name="com.SauceDemo.Swanglabs.TestCase.CartTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:38:56 EEST" name="setUp" finished-at="2026-05-19T01:39:01 EEST" duration-ms="4917" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:51:32 EEST" name="setUp" finished-at="2026-05-19T18:51:36 EEST" duration-ms="3975" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:38:56 EEST" name="setUp" finished-at="2026-05-19T01:39:00 EEST" duration-ms="4404" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:51:32 EEST" name="setUp" finished-at="2026-05-19T18:51:36 EEST" duration-ms="3967" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:38:56 EEST" name="setUp" finished-at="2026-05-19T01:39:00 EEST" duration-ms="4405" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:51:32 EEST" name="setUp" finished-at="2026-05-19T18:51:36 EEST" duration-ms="3984" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="removeProductFromCartTestAndVerifyCartIsEmpty()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:01 EEST" name="removeProductFromCartTestAndVerifyCartIsEmpty" finished-at="2026-05-19T01:39:09 EEST" duration-ms="8645" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- removeProductFromCartTestAndVerifyCartIsEmpty -->
-        <test-method signature="continueShoppingNavigationTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:01 EEST" name="continueShoppingNavigationTest" finished-at="2026-05-19T01:39:09 EEST" duration-ms="8327" status="PASS">
+        <test-method signature="continueShoppingNavigationTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:51:37 EEST" name="continueShoppingNavigationTest" description="Verify &#039;Continue Shopping&#039; Button Redirects Users Back to Product Catalog" finished-at="2026-05-19T18:51:57 EEST" duration-ms="20451" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- continueShoppingNavigationTest -->
-        <test-method signature="navigateToCheckoutTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:01 EEST" name="navigateToCheckoutTest" finished-at="2026-05-19T01:39:09 EEST" duration-ms="7927" status="PASS">
+        <test-method signature="navigateToCheckoutTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:51:37 EEST" name="navigateToCheckoutTest" description="Verify Seamless Redirection from Cart to Checkout Information Page" finished-at="2026-05-19T18:52:06 EEST" duration-ms="29427" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- navigateToCheckoutTest -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:09 EEST" name="tearDown" finished-at="2026-05-19T01:39:09 EEST" duration-ms="255" status="PASS">
+        <test-method signature="removeProductFromCartTestAndVerifyCartIsEmpty()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:51:37 EEST" name="removeProductFromCartTestAndVerifyCartIsEmpty" description="Verify Cart is Fully Cleared After Removing All Added Products" finished-at="2026-05-19T18:52:06 EEST" duration-ms="29758" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeProductFromCartTestAndVerifyCartIsEmpty -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:51:57 EEST" name="tearDown" finished-at="2026-05-19T18:51:57 EEST" duration-ms="193" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=continueShoppingNavigationTest status=SUCCESS method=CartTest.continueShoppingNavigationTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d] output={null}]]]>
+                <![CDATA[[TestResult name=continueShoppingNavigationTest status=SUCCESS method=CartTest.continueShoppingNavigationTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:09 EEST" name="tearDown" finished-at="2026-05-19T01:39:09 EEST" duration-ms="208" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=navigateToCheckoutTest status=SUCCESS method=CartTest.navigateToCheckoutTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:09 EEST" name="setUp" finished-at="2026-05-19T01:39:12 EEST" duration-ms="2500" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:51:57 EEST" name="setUp" finished-at="2026-05-19T18:51:58 EEST" duration-ms="978" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:09 EEST" name="tearDown" finished-at="2026-05-19T01:39:10 EEST" duration-ms="665" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=removeProductFromCartTestAndVerifyCartIsEmpty status=SUCCESS method=CartTest.removeProductFromCartTestAndVerifyCartIsEmpty()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:09 EEST" name="setUp" finished-at="2026-05-19T01:39:12 EEST" duration-ms="2531" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="verifyMultipleProductsAddedToCartAsNumbers()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:12 EEST" name="verifyMultipleProductsAddedToCartAsNumbers" finished-at="2026-05-19T01:39:15 EEST" duration-ms="3421" status="PASS">
+        <test-method signature="verifyMultipleProductsAddedToCartAsNumbers()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:51:58 EEST" name="verifyMultipleProductsAddedToCartAsNumbers" description="Verify Dynamic Cart Badge and List Quantities Match Added Items Number" finished-at="2026-05-19T18:52:04 EEST" duration-ms="5409" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyMultipleProductsAddedToCartAsNumbers -->
-        <test-method signature="verifyMultipleProductsAddedToCartByNames()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:12 EEST" name="verifyMultipleProductsAddedToCartByNames" finished-at="2026-05-19T01:39:14 EEST" duration-ms="2619" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyMultipleProductsAddedToCartByNames -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:14 EEST" name="tearDown" finished-at="2026-05-19T01:39:15 EEST" duration-ms="547" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:52:04 EEST" name="tearDown" finished-at="2026-05-19T18:52:05 EEST" duration-ms="713" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyMultipleProductsAddedToCartByNames status=SUCCESS method=CartTest.verifyMultipleProductsAddedToCartByNames()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d] output={null}]]]>
+                <![CDATA[[TestResult name=verifyMultipleProductsAddedToCartAsNumbers status=SUCCESS method=CartTest.verifyMultipleProductsAddedToCartAsNumbers()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d]" started-at="2026-05-19T01:39:15 EEST" name="tearDown" finished-at="2026-05-19T01:39:15 EEST" duration-ms="230" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:52:05 EEST" name="setUp" finished-at="2026-05-19T18:52:07 EEST" duration-ms="2238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:52:06 EEST" name="tearDown" finished-at="2026-05-19T18:52:07 EEST" duration-ms="875" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyMultipleProductsAddedToCartAsNumbers status=SUCCESS method=CartTest.verifyMultipleProductsAddedToCartAsNumbers()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@3f4b840d] output={null}]]]>
+                <![CDATA[[TestResult name=navigateToCheckoutTest status=SUCCESS method=CartTest.navigateToCheckoutTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:52:06 EEST" name="tearDown" finished-at="2026-05-19T18:52:11 EEST" duration-ms="4215" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=removeProductFromCartTestAndVerifyCartIsEmpty status=SUCCESS method=CartTest.removeProductFromCartTestAndVerifyCartIsEmpty()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="verifyMultipleProductsAddedToCartByNames()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:52:07 EEST" name="verifyMultipleProductsAddedToCartByNames" description="Verify Strict Product Name Mapping and Content Consistency inside Cart List" finished-at="2026-05-19T18:52:21 EEST" duration-ms="14431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMultipleProductsAddedToCartByNames -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49]" started-at="2026-05-19T18:52:21 EEST" name="tearDown" finished-at="2026-05-19T18:52:22 EEST" duration-ms="889" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyMultipleProductsAddedToCartByNames status=SUCCESS method=CartTest.verifyMultipleProductsAddedToCartByNames()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CartTest@70211e49] output={null}]]]>
               </value>
             </param>
           </params>
@@ -125,19 +125,19 @@
         </test-method> <!-- tearDown -->
       </class> <!-- com.SauceDemo.Swanglabs.TestCase.CartTest -->
       <class name="com.SauceDemo.Swanglabs.TestCase.ProductTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.ProductTest@8d7b252]" started-at="2026-05-19T01:39:32 EEST" name="setUp" finished-at="2026-05-19T01:39:34 EEST" duration-ms="1423" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.ProductTest@70f31322]" started-at="2026-05-19T18:52:53 EEST" name="setUp" finished-at="2026-05-19T18:52:54 EEST" duration-ms="1861" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="ClickOnProductAndVerifyIfItTheSameProduct()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.ProductTest@8d7b252]" started-at="2026-05-19T01:39:34 EEST" name="ClickOnProductAndVerifyIfItTheSameProduct" finished-at="2026-05-19T01:39:40 EEST" duration-ms="6236" status="PASS">
+        <test-method signature="ClickOnProductAndVerifyIfItTheSameProduct()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.ProductTest@70f31322]" started-at="2026-05-19T18:52:54 EEST" name="ClickOnProductAndVerifyIfItTheSameProduct" description="Verify Product Title Consistency Between Catalog and Details Page" finished-at="2026-05-19T18:52:57 EEST" duration-ms="2532" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ClickOnProductAndVerifyIfItTheSameProduct -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.ProductTest@8d7b252]" started-at="2026-05-19T01:39:40 EEST" name="tearDown" finished-at="2026-05-19T01:39:40 EEST" duration-ms="253" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.ProductTest@70f31322]" started-at="2026-05-19T18:52:57 EEST" name="tearDown" finished-at="2026-05-19T18:52:57 EEST" duration-ms="438" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=ClickOnProductAndVerifyIfItTheSameProduct status=SUCCESS method=ProductTest.ClickOnProductAndVerifyIfItTheSameProduct()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.ProductTest@8d7b252] output={null}]]]>
+                <![CDATA[[TestResult name=ClickOnProductAndVerifyIfItTheSameProduct status=SUCCESS method=ProductTest.ClickOnProductAndVerifyIfItTheSameProduct()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.ProductTest@70f31322] output={null}]]]>
               </value>
             </param>
           </params>
@@ -146,114 +146,114 @@
         </test-method> <!-- tearDown -->
       </class> <!-- com.SauceDemo.Swanglabs.TestCase.ProductTest -->
       <class name="com.SauceDemo.Swanglabs.TestCase.inventoryTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:15 EEST" name="setUp" finished-at="2026-05-19T01:39:19 EEST" duration-ms="3155" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:25 EEST" name="setUp" finished-at="2026-05-19T18:52:26 EEST" duration-ms="1176" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="AddSpecificItemsToCart()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:19 EEST" name="AddSpecificItemsToCart" finished-at="2026-05-19T01:39:19 EEST" duration-ms="8" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- AddSpecificItemsToCart -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:19 EEST" name="tearDown" finished-at="2026-05-19T01:39:20 EEST" duration-ms="1355" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=AddSpecificItemsToCart status=SUCCESS method=inventoryTest.AddSpecificItemsToCart()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:20 EEST" name="setUp" finished-at="2026-05-19T01:39:22 EEST" duration-ms="1548" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="AddToCartSuccessfully()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:22 EEST" name="AddToCartSuccessfully" finished-at="2026-05-19T01:39:24 EEST" duration-ms="2428" status="PASS">
+        <test-method signature="AddToCartSuccessfully()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:26 EEST" name="AddToCartSuccessfully" description="Verify Successful Product Addition to Cart from Catalog Page" finished-at="2026-05-19T18:52:29 EEST" duration-ms="2424" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- AddToCartSuccessfully -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:24 EEST" name="tearDown" finished-at="2026-05-19T01:39:24 EEST" duration-ms="220" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:29 EEST" name="tearDown" finished-at="2026-05-19T18:52:29 EEST" duration-ms="281" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=AddToCartSuccessfully status=SUCCESS method=inventoryTest.AddToCartSuccessfully()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3] output={null}]]]>
+                <![CDATA[[TestResult name=AddToCartSuccessfully status=SUCCESS method=inventoryTest.AddToCartSuccessfully()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:24 EEST" name="setUp" finished-at="2026-05-19T01:39:25 EEST" duration-ms="1217" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:29 EEST" name="setUp" finished-at="2026-05-19T18:52:31 EEST" duration-ms="1851" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:25 EEST" name="setUp" finished-at="2026-05-19T01:39:27 EEST" duration-ms="1864" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:29 EEST" name="setUp" finished-at="2026-05-19T18:52:32 EEST" duration-ms="3453" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyBackFromDetailReturnsToInventory()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:25 EEST" name="verifyBackFromDetailReturnsToInventory" finished-at="2026-05-19T01:39:29 EEST" duration-ms="3186" status="PASS">
+        <test-method signature="testSortProductsByPriceLowToHigh()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:31 EEST" name="testSortProductsByPriceLowToHigh" description="Verify Dynamic Product Catalog Sorting from Lowest to Highest Price Matrix" finished-at="2026-05-19T18:52:45 EEST" duration-ms="13828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortProductsByPriceLowToHigh -->
+        <test-method signature="verifyBackFromDetailReturnsToInventory()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:33 EEST" name="verifyBackFromDetailReturnsToInventory" description="Verify &#039;Back to Products&#039; Action Returns User Seamlessly to Main Catalog" finished-at="2026-05-19T18:52:46 EEST" duration-ms="13468" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyBackFromDetailReturnsToInventory -->
-        <test-method signature="verifyCartIconNavigatesToCartPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:27 EEST" name="verifyCartIconNavigatesToCartPage" finished-at="2026-05-19T01:39:29 EEST" duration-ms="2541" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:34 EEST" name="setUp" finished-at="2026-05-19T18:52:38 EEST" duration-ms="3726" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyCartIconNavigatesToCartPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:38 EEST" name="verifyCartIconNavigatesToCartPage" description="Verify Shopping Cart Floating Icon Navigates Directly to Cart Overview Page" finished-at="2026-05-19T18:52:51 EEST" duration-ms="13589" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCartIconNavigatesToCartPage -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:27 EEST" name="setUp" finished-at="2026-05-19T01:39:28 EEST" duration-ms="1201" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:45 EEST" name="tearDown" finished-at="2026-05-19T18:52:47 EEST" duration-ms="1996" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSortProductsByPriceLowToHigh status=SUCCESS method=inventoryTest.testSortProductsByPriceLowToHigh()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:46 EEST" name="tearDown" finished-at="2026-05-19T18:52:47 EEST" duration-ms="554" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyBackFromDetailReturnsToInventory status=SUCCESS method=inventoryTest.verifyBackFromDetailReturnsToInventory()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:47 EEST" name="setUp" finished-at="2026-05-19T18:52:48 EEST" duration-ms="1501" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyClickProductImageNavigatesToDetailPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:28 EEST" name="verifyClickProductImageNavigatesToDetailPage" finished-at="2026-05-19T01:39:32 EEST" duration-ms="3263" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:47 EEST" name="setUp" finished-at="2026-05-19T18:52:48 EEST" duration-ms="1532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyClickProductImageNavigatesToDetailPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:48 EEST" name="verifyClickProductImageNavigatesToDetailPage" description="Verify Clicking Product Image Navigates to Detailed Product Page" finished-at="2026-05-19T18:52:52 EEST" duration-ms="4003" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyClickProductImageNavigatesToDetailPage -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:29 EEST" name="tearDown" finished-at="2026-05-19T01:39:29 EEST" duration-ms="412" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=verifyBackFromDetailReturnsToInventory status=SUCCESS method=inventoryTest.verifyBackFromDetailReturnsToInventory()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:29 EEST" name="setUp" finished-at="2026-05-19T01:39:30 EEST" duration-ms="1216" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:29 EEST" name="tearDown" finished-at="2026-05-19T01:39:30 EEST" duration-ms="334" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=verifyCartIconNavigatesToCartPage status=SUCCESS method=inventoryTest.verifyCartIconNavigatesToCartPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method signature="verifyClickProductNameNavigatesToDetailPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:30 EEST" name="verifyClickProductNameNavigatesToDetailPage" finished-at="2026-05-19T01:39:39 EEST" duration-ms="8446" status="PASS">
+        <test-method signature="verifyClickProductNameNavigatesToDetailPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:48 EEST" name="verifyClickProductNameNavigatesToDetailPage" description="Verify Clicking Product Name Link Navigates to Detailed Product Page" finished-at="2026-05-19T18:52:52 EEST" duration-ms="4291" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyClickProductNameNavigatesToDetailPage -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:32 EEST" name="tearDown" finished-at="2026-05-19T01:39:32 EEST" duration-ms="830" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:51 EEST" name="tearDown" finished-at="2026-05-19T18:52:52 EEST" duration-ms="994" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyClickProductImageNavigatesToDetailPage status=SUCCESS method=inventoryTest.verifyClickProductImageNavigatesToDetailPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3] output={null}]]]>
+                <![CDATA[[TestResult name=verifyCartIconNavigatesToCartPage status=SUCCESS method=inventoryTest.verifyCartIconNavigatesToCartPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3]" started-at="2026-05-19T01:39:39 EEST" name="tearDown" finished-at="2026-05-19T01:39:40 EEST" duration-ms="1820" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:52 EEST" name="tearDown" finished-at="2026-05-19T18:52:53 EEST" duration-ms="412" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyClickProductNameNavigatesToDetailPage status=SUCCESS method=inventoryTest.verifyClickProductNameNavigatesToDetailPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@68c87fc3] output={null}]]]>
+                <![CDATA[[TestResult name=verifyClickProductImageNavigatesToDetailPage status=SUCCESS method=inventoryTest.verifyClickProductImageNavigatesToDetailPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d]" started-at="2026-05-19T18:52:52 EEST" name="tearDown" finished-at="2026-05-19T18:52:53 EEST" duration-ms="762" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyClickProductNameNavigatesToDetailPage status=SUCCESS method=inventoryTest.verifyClickProductNameNavigatesToDetailPage()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.inventoryTest@6be7bf6d] output={null}]]]>
               </value>
             </param>
           </params>
@@ -262,38 +262,38 @@
         </test-method> <!-- tearDown -->
       </class> <!-- com.SauceDemo.Swanglabs.TestCase.inventoryTest -->
       <class name="com.SauceDemo.Swanglabs.TestCase.CheckoutTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@31464a43]" started-at="2026-05-19T01:39:10 EEST" name="setUp" finished-at="2026-05-19T01:39:12 EEST" duration-ms="2115" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@3b46dd8]" started-at="2026-05-19T18:52:07 EEST" name="setUp" finished-at="2026-05-19T18:52:10 EEST" duration-ms="2798" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="checkoutMandatoryFieldsTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@31464a43]" started-at="2026-05-19T01:39:12 EEST" name="checkoutMandatoryFieldsTest" finished-at="2026-05-19T01:39:15 EEST" duration-ms="3130" status="PASS">
+        <test-method signature="checkoutMandatoryFieldsTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@3b46dd8]" started-at="2026-05-19T18:52:10 EEST" name="checkoutMandatoryFieldsTest" description="Verify Field Validation Constraints on Empty Checkout Form Submission" finished-at="2026-05-19T18:52:24 EEST" duration-ms="14075" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- checkoutMandatoryFieldsTest -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@31464a43]" started-at="2026-05-19T01:39:15 EEST" name="setUp" finished-at="2026-05-19T01:39:16 EEST" duration-ms="1570" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@3b46dd8]" started-at="2026-05-19T18:52:11 EEST" name="setUp" finished-at="2026-05-19T18:52:14 EEST" duration-ms="3611" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@31464a43]" started-at="2026-05-19T01:39:15 EEST" name="tearDown" finished-at="2026-05-19T01:39:15 EEST" duration-ms="269" status="PASS">
+        <test-method signature="successfulCheckoutFlow()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@3b46dd8]" started-at="2026-05-19T18:52:14 EEST" name="successfulCheckoutFlow" description="Verify End-to-End Successful Checkout and Order Placement Flow" finished-at="2026-05-19T18:52:28 EEST" duration-ms="13105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- successfulCheckoutFlow -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@3b46dd8]" started-at="2026-05-19T18:52:24 EEST" name="tearDown" finished-at="2026-05-19T18:52:25 EEST" duration-ms="1138" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=checkoutMandatoryFieldsTest status=SUCCESS method=CheckoutTest.checkoutMandatoryFieldsTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@31464a43] output={null}]]]>
+                <![CDATA[[TestResult name=checkoutMandatoryFieldsTest status=SUCCESS method=CheckoutTest.checkoutMandatoryFieldsTest()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@3b46dd8] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method signature="successfulCheckoutFlow()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@31464a43]" started-at="2026-05-19T01:39:17 EEST" name="successfulCheckoutFlow" finished-at="2026-05-19T01:39:24 EEST" duration-ms="7843" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- successfulCheckoutFlow -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@31464a43]" started-at="2026-05-19T01:39:24 EEST" name="tearDown" finished-at="2026-05-19T01:39:25 EEST" duration-ms="366" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@3b46dd8]" started-at="2026-05-19T18:52:28 EEST" name="tearDown" finished-at="2026-05-19T18:52:29 EEST" duration-ms="1483" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=successfulCheckoutFlow status=SUCCESS method=CheckoutTest.successfulCheckoutFlow()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@31464a43] output={null}]]]>
+                <![CDATA[[TestResult name=successfulCheckoutFlow status=SUCCESS method=CheckoutTest.successfulCheckoutFlow()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.CheckoutTest@3b46dd8] output={null}]]]>
               </value>
             </param>
           </params>
@@ -302,19 +302,19 @@
         </test-method> <!-- tearDown -->
       </class> <!-- com.SauceDemo.Swanglabs.TestCase.CheckoutTest -->
       <class name="com.SauceDemo.Swanglabs.TestCase.RestAssuredTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.RestAssuredTest@4682eba5]" started-at="2026-05-19T01:39:40 EEST" name="setUp" finished-at="2026-05-19T01:39:41 EEST" duration-ms="888" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.RestAssuredTest@3f1ddac2]" started-at="2026-05-19T18:52:53 EEST" name="setUp" finished-at="2026-05-19T18:52:55 EEST" duration-ms="1979" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="shouldLoginUsingCookies()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.RestAssuredTest@4682eba5]" started-at="2026-05-19T01:39:41 EEST" name="shouldLoginUsingCookies" finished-at="2026-05-19T01:39:49 EEST" duration-ms="7167" status="PASS">
+        <test-method signature="shouldLoginUsingCookies()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.RestAssuredTest@3f1ddac2]" started-at="2026-05-19T18:52:55 EEST" name="shouldLoginUsingCookies" description="Verify UI Authentication Bypass Using RestAssured Session Cookies" finished-at="2026-05-19T18:53:05 EEST" duration-ms="10015" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- shouldLoginUsingCookies -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.RestAssuredTest@4682eba5]" started-at="2026-05-19T01:39:49 EEST" name="tearDown" finished-at="2026-05-19T01:39:50 EEST" duration-ms="1781" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.RestAssuredTest@3f1ddac2]" started-at="2026-05-19T18:53:05 EEST" name="tearDown" finished-at="2026-05-19T18:53:08 EEST" duration-ms="2579" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=shouldLoginUsingCookies status=SUCCESS method=RestAssuredTest.shouldLoginUsingCookies()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.RestAssuredTest@4682eba5] output={null}]]]>
+                <![CDATA[[TestResult name=shouldLoginUsingCookies status=SUCCESS method=RestAssuredTest.shouldLoginUsingCookies()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.RestAssuredTest@3f1ddac2] output={null}]]]>
               </value>
             </param>
           </params>
@@ -323,11 +323,11 @@
         </test-method> <!-- tearDown -->
       </class> <!-- com.SauceDemo.Swanglabs.TestCase.RestAssuredTest -->
       <class name="com.SauceDemo.Swanglabs.TestCase.LoginTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:30 EEST" name="setUp" finished-at="2026-05-19T01:39:32 EEST" duration-ms="2417" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:52:52 EEST" name="setUp" finished-at="2026-05-19T18:52:54 EEST" duration-ms="1703" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:32 EEST" name="loginTest" data-provider="loginData" finished-at="2026-05-19T01:39:41 EEST" duration-ms="8916" status="PASS">
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:52:54 EEST" name="loginTest" data-provider="loginData" finished-at="2026-05-19T18:52:56 EEST" duration-ms="2625" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -348,22 +348,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:41 EEST" name="tearDown" finished-at="2026-05-19T01:39:43 EEST" duration-ms="2310" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:52:56 EEST" name="tearDown" finished-at="2026-05-19T18:52:57 EEST" duration-ms="699" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b] output={null}]]]>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:43 EEST" name="setUp" finished-at="2026-05-19T01:39:45 EEST" duration-ms="1318" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:52:57 EEST" name="setUp" finished-at="2026-05-19T18:52:59 EEST" duration-ms="2112" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:45 EEST" name="loginTest" data-provider="loginData" finished-at="2026-05-19T01:39:49 EEST" duration-ms="4495" status="PASS">
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:52:59 EEST" name="loginTest" data-provider="loginData" finished-at="2026-05-19T18:53:04 EEST" duration-ms="4995" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -384,22 +384,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:49 EEST" name="tearDown" finished-at="2026-05-19T01:39:49 EEST" duration-ms="244" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:53:04 EEST" name="tearDown" finished-at="2026-05-19T18:53:05 EEST" duration-ms="459" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b] output={null}]]]>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:49 EEST" name="setUp" finished-at="2026-05-19T01:39:50 EEST" duration-ms="849" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:53:05 EEST" name="setUp" finished-at="2026-05-19T18:53:08 EEST" duration-ms="3476" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:50 EEST" name="loginTest" data-provider="loginData" finished-at="2026-05-19T01:39:52 EEST" duration-ms="1467" status="PASS">
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:53:08 EEST" name="loginTest" data-provider="loginData" finished-at="2026-05-19T18:53:14 EEST" duration-ms="5300" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -420,22 +420,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:52 EEST" name="tearDown" finished-at="2026-05-19T01:39:52 EEST" duration-ms="182" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:53:14 EEST" name="tearDown" finished-at="2026-05-19T18:53:14 EEST" duration-ms="291" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b] output={null}]]]>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:52 EEST" name="setUp" finished-at="2026-05-19T01:39:53 EEST" duration-ms="784" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:53:14 EEST" name="setUp" finished-at="2026-05-19T18:53:15 EEST" duration-ms="827" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:53 EEST" name="loginTest" data-provider="loginData" finished-at="2026-05-19T01:39:54 EEST" duration-ms="1483" status="PASS">
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:53:15 EEST" name="loginTest" data-provider="loginData" finished-at="2026-05-19T18:53:17 EEST" duration-ms="2524" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -456,22 +456,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:54 EEST" name="tearDown" finished-at="2026-05-19T01:39:54 EEST" duration-ms="188" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:53:17 EEST" name="tearDown" finished-at="2026-05-19T18:53:18 EEST" duration-ms="371" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b] output={null}]]]>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:54 EEST" name="setUp" finished-at="2026-05-19T01:39:55 EEST" duration-ms="792" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:53:18 EEST" name="setUp" finished-at="2026-05-19T18:53:20 EEST" duration-ms="2163" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:55 EEST" name="loginTest" data-provider="loginData" finished-at="2026-05-19T01:39:56 EEST" duration-ms="1412" status="PASS">
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:53:20 EEST" name="loginTest" data-provider="loginData" finished-at="2026-05-19T18:53:26 EEST" duration-ms="5899" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -492,11 +492,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b]" started-at="2026-05-19T01:39:57 EEST" name="tearDown" finished-at="2026-05-19T01:39:57 EEST" duration-ms="161" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8]" started-at="2026-05-19T18:53:26 EEST" name="tearDown" finished-at="2026-05-19T18:53:26 EEST" duration-ms="517" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@bc0f53b] output={null}]]]>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.SauceDemo.Swanglabs.TestCase.LoginTest@7318daf8] output={null}]]]>
               </value>
             </param>
           </params>
