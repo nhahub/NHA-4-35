@@ -20,7 +20,6 @@ import java.util.List;
 
 public class BaseTest {
 
-    // استخدام الـ ThreadLocal لتأمين الـ Parallel Testing
     protected static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
 
     public void setDriver(WebDriver driver) {
@@ -40,20 +39,17 @@ public class BaseTest {
     @AfterMethod
     public void tearDown(ITestResult result) {
         try {
-            // 1. أخذ لقطة شاشة فقط في حالة فشل الاختبار (Best Practice)
             if (result.getStatus() == ITestResult.FAILURE) {
                 String testCaseName = result.getMethod().getMethodName();
-                // إصلاح المسار ليكون اسم الملف هو اسم التست: testCaseName.png
                 File destFile = new File("target" + File.separator + "ScreenShots" + File.separator + testCaseName + ".png");
                 TakeScreenShots(destFile);
             }
         } catch (Exception e) {
             System.out.println("Exception while taking screenshot: " + e.getMessage());
         } finally {
-            // 2. التأكد من قفل المتصفح وتنظيف الـ Thread لمنع التعليق (Hang)
             if (getDriver() != null) {
                 getDriver().quit();
-                driver.remove(); // 💡 السطر السحري لمنع هنجة الـ ThreadLocal
+                driver.remove(); 
             }
         }
     }
