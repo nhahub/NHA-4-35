@@ -1,0 +1,11 @@
+# Project Attachments & Deliverables
+
+This repository is supported by external deliverables and execution media hosted on Google Drive. You can access the full folder [here](https://drive.google.com/drive/folders/1EPfaW_LZpchdFkL8nOBUqzFRfvzJlJLu?usp=drive_link).
+
+### Drive Contents:
+
+* **Test Execution Videos:** Recorded walkthroughs of automated and manual test run executions.
+* **SauceDemo Manual Testing Documentation:** Comprehensive manual test cases and test scenarios executed on the SauceDemo application.
+* **SauceDemo Test Plan:** Detailed QA strategy, scope, resources, and schedule for the SauceDemo testing lifecycle.
+* **QACart Postman Collection:** API testing collection tailored for integration and migration into RestAssured automation framework.
+* **Database Design:** Architectural schema, entity-relationship diagrams (ERD), and database structure documentation.
